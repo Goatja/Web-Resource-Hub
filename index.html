@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Resource Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Web Resource Hub</h1>
+    </header>
+    <main>
+        <section class="form-container">
+            <h2>Agregar Nuevo Recurso</h2>
+            <form id="resource-form">
+                <input type="hidden" id="resource-id">
+                <div class="form-group">
+                    <label for="resource-url">URL del Recurso</label>
+                    <input type="url" id="resource-url" placeholder="https://ejemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="resource-title">Título</label>
+                    <input type="text" id="resource-title" placeholder="Mi Recurso Increíble" required>
+                </div>
+                <div class="form-group">
+                    <label for="resource-description">Descripción</label>
+                    <textarea id="resource-description" rows="4" placeholder="Una breve descripción del recurso..."></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Guardar Recurso</button>
+                    <button type="button" id="cancel-edit" class="btn btn-secondary" style="display: none;">Cancelar Edición</button>
+                </div>
+            </form>
+        </section>
+        <section class="resources-container">
+            <h2>Mis Recursos</h2>
+            <div id="resources-list" class="grid"></div>
+        </section>
+    </main>
+    <footer>
+        <p>Construido con ❤️ por <a href="#">Goatja</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
